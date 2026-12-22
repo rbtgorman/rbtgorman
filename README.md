@@ -1,6 +1,6 @@
 ## Hello, I'm Robert Gorman
 
-I'm an IT professional at Rutgers University moving into data analytics. My main project is **[Hockey Hacks](https://hockeyhacks.com)**, an NHL stats site I built end to end: the data pipeline, the database, the model and the website. I bridge the gap between hands-on infrastructure (Windows Server, Active Directory) and data analytics, backed by my MS in Business Analytics (FinTech) and my BS coursework at Rutgers.
+I'm an IT professional at Rutgers University with web application development and system administration experience moving into data analytics. My main project is **[Hockey Hacks](https://hockeyhacks.com)**, an NHL stats site I built end to end: the data pipeline, the database, the model and the website. I bridge the gap between hands-on infrastructure (Windows Server, Active Directory) and data analytics, backed by my MS in Business Analytics (FinTech) and my BS coursework at Rutgers.
 
 **[hockeyhacks.com](https://hockeyhacks.com)** · [Portfolio](https://robert-gorman.netlify.app/) · [rbtgorman@gmail.com](mailto:rbtgorman@gmail.com)
 
